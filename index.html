@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body class="ok">
+  <div class="nav">
+    <label>About</label> <label>Home</label> <label>Contact</label> <label>Setting</label>
+  </div>
+  <div class="para">
+   🌿 Nature is the ultimate masterpiece—an ever-changing canvas painted with mountains, rivers, forests, and skies. It offers serenity in the rustling of leaves, wisdom in the rhythm of seasons, and wonder in the smallest creatures. From the vibrant colors of a sunset to the quiet resilience of a tree growing through stone, nature reminds us of life's beauty and balance. It nourishes not just our bodies but our minds and spirits, grounding us in something timeless and vast. In its presence, we find both peace and perspective.
+
+  </div>
+  <div class="imagecontainer">
+  <div class="image-1"> <img alt="image" src="nan.jpeg"> </div>
+  <div class="image-2"> <img alt="image" src="nan1.jpeg"> </div>
+  <div class="image-3"> <img alt="image" src="nan5.jpeg"> </div>
+  <div class="image-4"> <img alt="image" src="nan6.jpeg"> </div>
+  </div >
+  <div class="para">
+
+  </div>
+  <hr class="hr" color="black">
+  <footer class="para">
+    <h1>🌐 Stay Connected With Us</h1>
+    <p>We’re more than just tech—we’re a community. Follow us on Instagram for the latest drops and style inspo, chat with us on WhatsApp for quick support, and join the conversation on Facebook and X to stay in the loop. Got questions or just want to say hi? We’re always just a message away. Let’s connect and keep the vibes going!</p>
+   </footer> 
+    <div class="anc">
+    <a class="anc" href="https://www.whatsapp.com/">Whatsapp</a> <a class="anc" href="https://www.instagram.com/">Instagram</a> <a class="anc" href="https://twitter.com/">X</a> <a class="anc" href="https://www.facebook.com/">Facebook</a> <a class="anc" href="https://www.youtube.com/">Youtube</a> 
+    </div>
+
+</body>
+
+<style>
+.nav{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: green;
+    color: white;
+    height: 40px;
+    border: 1px black solid;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.ok{
+    background-color: lightgreen;
+
+}
+.para{
+  margin-top: 30px;
+  font-family: sans-serif;
+  font-size: medium;
+  font-weight: lighter;
+}
+.imagecontainer{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 5px;
+   /* border: 1px black solid;*/
+   flex-basis: 23%;
+
+}
+
+.anc{
+    text-decoration: none;
+    color: black;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    cursor:pointer;
+}
+
+.hr{
+    margin-bottom: 10px;
+}
+
+.image-1,.image-2,.image-3,.image-4{
+   
+    flex-basis: 23%;
+    gap: 10px;
+    
+}
+
+
+@media screen and (max-width: 768px) {
+ 
+
+  .imagecontainer {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .image-1, .image-2, .image-3, .image-4 {
+    flex-basis: 100%;
+    margin-bottom: 10px;
+  }
+
+  .para {
+    font-size: 14px;
+    padding: 0 10px;
+  }
+
+  .anc {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+    text-align: center;
+  }
+
+  footer h1 {
+    font-size: 18px;
+    text-align: center;
+  }
+
+  footer p {
+    font-size: 14px;
+    text-align: center;
+    padding: 0 10px;
+  }
+}
+
+
+
+
+
+
+</style>
+
+</html>
